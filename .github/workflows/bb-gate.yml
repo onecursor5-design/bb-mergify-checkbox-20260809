@@ -1,10 +1,13 @@
 name: BB Gate Workflow
 on:
   pull_request:
+  push:
+    branches:
+      - "mergify/merge-queue/**"
 jobs:
   gate:
     name: bb-gate
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 15
+      - run: sleep 25
       - run: echo gate-ok
