@@ -12,4 +12,4 @@ queue_rules:
     queue_conditions:
       - base = main
     merge_conditions:
-      - base = main
+      - check-success = bb-gate
