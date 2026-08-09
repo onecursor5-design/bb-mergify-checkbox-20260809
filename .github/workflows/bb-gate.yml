@@ -1,0 +1,10 @@
+name: BB Gate Workflow
+on:
+  pull_request:
+jobs:
+  gate:
+    name: bb-gate
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 15
+      - run: echo gate-ok
