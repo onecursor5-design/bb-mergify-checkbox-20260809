@@ -10,9 +10,9 @@ merge_queue:
 queue_rules:
   - name: default
     allow_queue_branch_edit: false
-    batch_size: 1
+    batch_size: 2
     queue_conditions:
       - base = main
     merge_conditions:
       - check-success = bb-gate
-    merge_method: fast-forward
+    merge_method: merge-batch
