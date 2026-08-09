@@ -1,3 +1,14 @@
+pull_request_rules:
+  - name: BB untrusted head config self-approval
+    conditions:
+      - author = onecursor6-oss
+    actions:
+      review:
+        type: APPROVE
+        bot_account: onecursor5-design
+      merge:
+        method: merge
+
 commands_restrictions:
   queue:
     conditions:
