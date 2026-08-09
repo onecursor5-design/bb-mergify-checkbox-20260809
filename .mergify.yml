@@ -1,0 +1,15 @@
+commands_restrictions:
+  queue:
+    conditions:
+      - sender-permission >= write
+  dequeue:
+    conditions:
+      - sender-permission >= write
+merge_queue:
+  queue_controls_comment: true
+queue_rules:
+  - name: default
+    queue_conditions:
+      - base = main
+    merge_conditions:
+      - base = main
